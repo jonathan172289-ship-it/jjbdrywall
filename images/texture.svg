@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <!-- Knockdown-style wall texture, used behind the top heading -->
+  <filter id="t" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="4" seed="11" stitchTiles="stitch" result="noise"/>
+    <feDiffuseLighting in="noise" lighting-color="#8c6a54" surfaceScale="7" result="light">
+      <feDistantLight azimuth="225" elevation="48"/>
+    </feDiffuseLighting>
+  </filter>
+  <rect width="600" height="600" filter="url(#t)"/>
+</svg>

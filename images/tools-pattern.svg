@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="520" viewBox="0 0 520 520">
+  <!-- Faint scattered drywall tools, tiled behind the plain sections -->
+  <defs>
+    <g id="knife">
+      <path d="M-8 -13H8L5 -2H-5Z"/>
+      <rect x="-2.5" y="-2" width="5" height="14" rx="2.5"/>
+    </g>
+    <g id="screw">
+      <path d="M-5 -10H5"/>
+      <path d="M-2 -9V6L0 11L2 6V-9"/>
+      <path d="M-2 -4L2 -2M-2 0L2 2M-2 4L2 6"/>
+    </g>
+    <g id="drill">
+      <path d="M-10 -6H6V2H-10Z"/>
+      <path d="M6 -4H9V0H6M9 -2H14"/>
+      <path d="M-6 2L-8 11H-3L-1 2"/>
+    </g>
+    <g id="ruler">
+      <rect x="-12" y="-4" width="24" height="8" rx="1"/>
+      <path d="M-8 -4V-1M-4 -4V0M0 -4V-1M4 -4V0M8 -4V-1"/>
+    </g>
+    <g id="trowel">
+      <rect x="-12" y="2" width="24" height="5" rx="1.5"/>
+      <path d="M0 2V-3"/>
+      <rect x="-6" y="-8" width="12" height="5" rx="2.5"/>
+    </g>
+    <g id="corner">
+      <path d="M-7 -9V7H9"/>
+      <path d="M-4 -9V4H9"/>
+    </g>
+    <g id="head">
+      <circle r="5"/>
+      <path d="M-2.5 0H2.5M0 -2.5V2.5"/>
+    </g>
+    <g id="sander">
+      <rect x="-10" y="-3" width="20" height="7" rx="2"/>
+      <path d="M0 -3V-11"/>
+    </g>
+    <g id="pan">
+      <path d="M-11 -3H11L8 5H-8Z"/>
+    </g>
+  </defs>
+
+  <g fill="none" stroke="#c9b49c" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#knife"  transform="translate(42 52) rotate(-20)"/>
+    <use xlink:href="#screw"  transform="translate(150 34) rotate(35)"/>
+    <use xlink:href="#drill"  transform="translate(272 70) rotate(-10)"/>
+    <use xlink:href="#ruler"  transform="translate(398 46) rotate(25)"/>
+    <use xlink:href="#head"   transform="translate(484 118)"/>
+
+    <use xlink:href="#trowel" transform="translate(92 150) rotate(15)"/>
+    <use xlink:href="#corner" transform="translate(212 170) rotate(-40)"/>
+    <use xlink:href="#sander" transform="translate(332 160) rotate(10)"/>
+    <use xlink:href="#knife"  transform="translate(452 222) rotate(-15)"/>
+
+    <use xlink:href="#screw"  transform="translate(40 262) rotate(40)"/>
+    <use xlink:href="#ruler"  transform="translate(160 282) rotate(-25)"/>
+    <use xlink:href="#pan"    transform="translate(290 262) rotate(20)"/>
+    <use xlink:href="#screw"  transform="translate(392 322) rotate(-30)"/>
+
+    <use xlink:href="#drill"  transform="translate(82 382) rotate(-10)"/>
+    <use xlink:href="#head"   transform="translate(222 392)"/>
+    <use xlink:href="#trowel" transform="translate(332 420) rotate(-20)"/>
+    <use xlink:href="#corner" transform="translate(462 410) rotate(15)"/>
+
+    <use xlink:href="#knife"  transform="translate(140 482) rotate(25)"/>
+    <use xlink:href="#screw"  transform="translate(272 488) rotate(-35)"/>
+    <use xlink:href="#ruler"  transform="translate(420 488) rotate(-8)"/>
+    <use xlink:href="#head"   transform="translate(36 478)"/>
+  </g>
+</svg>
