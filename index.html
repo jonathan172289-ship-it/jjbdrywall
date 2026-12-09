@@ -23,6 +23,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <!-- Turns on the scroll animations (skipped for visitors who prefer less motion) -->
+  <script>
+    if ('IntersectionObserver' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      document.documentElement.classList.add('js-anim');
+    }
+  </script>
 
   <!-- Business details for Google and other search engines (not shown on the page).
        Once your Google Business Profile is live, add its link as "sameAs": ["https://..."]. -->
@@ -52,7 +58,7 @@
       { "@type": "City", "name": "Shrewsbury, PA" }
     ],
     "contactPoint": [
-      { "@type": "ContactPoint", "telephone": "+1-717-318-0579", "contactType": "customer service", "description": "Secretary" },
+      { "@type": "ContactPoint", "telephone": "+1-717-318-0579", "contactType": "customer service", "description": "Office/Estimator" },
       { "@type": "ContactPoint", "telephone": "+1-717-668-2126", "contactType": "sales", "description": "Project Manager" }
     ]
   }
@@ -71,6 +77,7 @@
         <a href="#work">Our Work</a>
         <a href="#services">Services</a>
         <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
         <a href="#reviews">Reviews</a>
         <a href="#areas">Areas</a>
         <a href="#contact">Contact</a>
@@ -78,7 +85,7 @@
 
       <div class="header-actions">
         <a href="tel:+17173180579" class="header-phone">(717) 318-0579</a>
-        <a href="#contact" class="btn btn-small">Free Estimate</a>
+        <a href="#contact" class="btn btn-small btn-shine">Free Estimate</a>
       </div>
     </div>
   </header>
@@ -94,7 +101,7 @@
           <div class="hero-text">
             <h1>Drywall done right in York, PA.</h1>
             <p>Licensed and insured, from small patches to full commercial builds.</p>
-            <a href="#contact" class="btn btn-large">Get Your Free Estimate</a>
+            <a href="#contact" class="btn btn-large btn-shine">Get Your Free Estimate</a>
           </div>
         </div>
       </div>
@@ -199,7 +206,7 @@
         <div class="video-text">
           <h2>Watch Us Work</h2>
           <p>Real JJB jobs, sped up to 30 seconds.</p>
-          <a href="#contact" class="btn btn-large">Get Your Free Estimate</a>
+          <a href="#contact" class="btn btn-large btn-shine">Get Your Free Estimate</a>
         </div>
         <div class="video-frame">
           <video id="timelapse" src="videos/jjb-timelapse.mp4" muted loop playsinline preload="metadata" aria-label="Timelapse of JJB Drywall jobs"></video>
@@ -319,27 +326,65 @@
       </div>
     </section>
 
-    <!-- ============ REVIEWS ============
-         Real client reviews. To add another, copy one <figure> block. -->
-    <section id="reviews" class="section">
+    <!-- ============ FAQ ============
+         Each question opens and closes on click. To add one, copy a <details> block. -->
+    <section id="faq" class="section">
       <div class="container">
         <div class="section-head">
-          <h2>What Clients Say</h2>
-          <p>Hear it from the people we've worked for.</p>
+          <h2>Drywall Questions, Answered</h2>
+          <p>Quick answers to what customers ask us most.</p>
         </div>
 
-        <div class="card-grid reviews-grid">
-          <figure class="review-card">
-            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <blockquote>"This crew is phenomenal! They hung 30 sheets and had them all taped and first coated in less than 8 hours! Very professional! I am so impressed with them. Their finishing work needed very little sanding and is smooth as silk! I highly recommend!!"</blockquote>
-            <figcaption><strong>Edmund Gobat</strong><span>Hang, tape &amp; finish</span></figcaption>
-          </figure>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Can you fix a hole or crack without redoing the whole wall?</summary>
+            <p>Yes. Most holes, cracks and nail pops can be patched, taped and feathered smooth so the repair blends right in.</p>
+          </details>
 
-          <figure class="review-card">
-            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <blockquote>"Artemeo did a great job finishing our basement! His crew paid attention to detail and was very professional throughout the process. I would highly recommend JJB for your remodel project."</blockquote>
-            <figcaption><strong>David Murta</strong><span>Basement finish</span></figcaption>
-          </figure>
+          <details class="faq-item">
+            <summary>Can you match my existing wall or ceiling texture?</summary>
+            <p>Yes. We match knockdown, orange peel and smooth finishes so new work looks like it was always there.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you repair water-damaged drywall?</summary>
+            <p>Yes. We cut out the damaged section, replace it and finish it smooth. Just make sure the leak is fixed first.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you hang the drywall and finish it too?</summary>
+            <p>Both. We hang, tape and finish, so one crew handles the job from bare studs to ready for paint.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What is a Level 5 finish, and do I need one?</summary>
+            <p>Level 5 is the smoothest drywall finish. It's best for bright light, glossy paint or high-end rooms. We'll tell you if your job needs it.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How long does a drywall job take?</summary>
+            <p>It depends on size. Each coat of mud needs time to dry, so even small repairs usually take more than one visit. You'll get a timeline with your estimate.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How messy is drywall work?</summary>
+            <p>Drywall makes dust, so we cover floors and furniture and clean up before we leave.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you take on basements and commercial jobs?</summary>
+            <p>Yes. We finish basements and additions, and hang and finish for builders on warehouses, offices and retail spaces.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are estimates free?</summary>
+            <p>Yes. Choose an in-person visit for an exact price, or send photos online for a quick price range.</p>
+          </details>
+        </div>
+
+        <div class="faq-cta">
+          <p>Still have a question?</p>
+          <a href="#contact" class="btn btn-large">Ask Us Anything</a>
         </div>
       </div>
     </section>
@@ -367,7 +412,7 @@
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section section-cream">
+    <section id="contact" class="section section-orange">
       <div class="container">
         <div class="section-head">
           <h2>Get Your Free Estimate</h2>
@@ -380,7 +425,7 @@
               <span class="contact-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
               </span>
-              <span><strong>Secretary</strong>(717) 318-0579</span>
+              <span><strong>Office/Estimator</strong>(717) 318-0579</span>
             </a>
             <a href="sms:+17173180579?&amp;body=Hi%20JJB%20Drywall%2C%20here%27s%20a%20photo%20of%20my%20project%20for%20an%20estimate%3A" class="contact-item">
               <span class="contact-icon" aria-hidden="true">
@@ -412,6 +457,28 @@
                Manage it at formspree.io. -->
           <form class="quote-form" id="quote-form" action="https://formspree.io/f/meakqpok" method="POST">
             <input type="hidden" name="_subject" value="New estimate request from website">
+
+            <!-- Estimate type: shows up in the email as "estimate_type" -->
+            <fieldset class="estimate-choice">
+              <legend>How would you like your estimate?</legend>
+              <div class="estimate-options">
+                <label class="estimate-option">
+                  <input type="radio" name="estimate_type" value="In-person visit" checked>
+                  <span class="option-body">
+                    <span class="option-title">In-person visit <span class="option-tag">Recommended</span></span>
+                    <span class="option-desc">We come out, measure and give you an exact price.</span>
+                  </span>
+                </label>
+                <label class="estimate-option">
+                  <input type="radio" name="estimate_type" value="Online">
+                  <span class="option-body">
+                    <span class="option-title">Online</span>
+                    <span class="option-desc">Send photos and details for a quick price range.</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
             <div class="form-row">
               <label>Name
                 <input type="text" name="name" autocomplete="name" required>
@@ -436,6 +503,10 @@
             <label>Project details
               <textarea name="message" rows="4" placeholder="Size of the job, location, timeline..."></textarea>
             </label>
+            <p class="estimate-note">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></svg>
+              <span>Online estimates are based on the photos and details you provide. Final pricing is confirmed after an on-site walkthrough, since hidden damage or site conditions can change the scope of work.</span>
+            </p>
             <p class="form-error" id="form-error" role="alert" hidden>Sorry, that didn't go through. Please call or text us at <a href="tel:+17173180579">(717) 318-0579</a>.</p>
             <button type="submit" class="btn btn-large btn-block">Request My Free Estimate</button>
           </form>
@@ -451,22 +522,149 @@
       </div>
     </section>
 
+    <!-- ============ REVIEWS ============
+         Real client reviews. To add another, copy one <figure> block. -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>What Our Customers Say</h2>
+          <p>Hear it from the people we've worked for.</p>
+        </div>
+
+        <div class="reviews-wrap">
+          <!-- Rating summary: update the number and count when you add reviews. -->
+          <div class="rating-bar">
+            <div class="rating-summary">
+              <span class="rating-title">Overall Rating</span>
+              <div class="rating-line">
+                <span class="rating-score">5.0</span>
+                <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <a class="rating-count" href="https://g.page/r/CZnmxMkrNtZXEBM" target="_blank" rel="noopener">(5 Google reviews)</a>
+              </div>
+            </div>
+            <!-- Opens the Google review form for JJB Drywall -->
+            <a href="https://g.page/r/CZnmxMkrNtZXEBM/review" class="btn btn-large" id="write-review" target="_blank" rel="noopener">Write a Review</a>
+          </div>
+
+          <!-- To add a review, copy one <figure> block and change the initial, name, job and text. -->
+          <div class="reviews-grid">
+            <figure class="review-card">
+              <figcaption class="reviewer">
+                <span class="avatar" aria-hidden="true">E</span>
+                <span><strong>Edmund Gobat</strong><span>Hang, tape &amp; finish</span></span>
+              </figcaption>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote class="review-text">This crew is phenomenal! They hung 30 sheets and had them all taped and first coated in less than 8 hours! Very professional! I am so impressed with them. Their finishing work needed very little sanding and is smooth as silk! I highly recommend!!</blockquote>
+              <button type="button" class="read-more" hidden>Read more</button>
+              <span class="review-source">Posted on Google</span>
+            </figure>
+
+            <figure class="review-card">
+              <figcaption class="reviewer">
+                <span class="avatar avatar-orange" aria-hidden="true">D</span>
+                <span><strong>David Murta</strong><span>Basement finish</span></span>
+              </figcaption>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote class="review-text">Artemeo did a great job finishing our basement! His crew paid attention to detail and was very professional throughout the process. I would highly recommend JJB for your remodel project.</blockquote>
+              <button type="button" class="read-more" hidden>Read more</button>
+              <span class="review-source">Posted on Google</span>
+            </figure>
+
+            <figure class="review-card">
+              <figcaption class="reviewer">
+                <span class="avatar avatar-dark" aria-hidden="true">N</span>
+                <span><strong>Nash Cortes</strong><span>Translated from Spanish</span></span>
+              </figcaption>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote class="review-text" lang="en">Great company, great work! &#128077;</blockquote>
+              <button type="button" class="read-more" hidden>Read more</button>
+              <span class="review-source">Posted on Google</span>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <a href="#top" class="logo" aria-label="JJB Drywall home">
-        <img src="images/logo.png" alt="JJB Drywall LLC" class="footer-logo">
-      </a>
-      <p>Family-owned, licensed and insured drywall contractor in York, Pennsylvania.</p>
-      <p class="footer-areas">Serving York, Lancaster, Harrisburg, Gettysburg, Red Lion, Shrewsbury &amp; surrounding areas.</p>
-      <div class="footer-links">
-        <a href="tel:+17173180579">Secretary: (717) 318-0579</a>
-        <a href="tel:+17176682126">Project Manager: (717) 668-2126</a>
-        <a href="mailto:jjbdrywallllc@hotmail.com">jjbdrywallllc@hotmail.com</a>
+    <div class="container footer-grid">
+
+      <!-- Column 1: logo and contact -->
+      <div class="footer-col footer-brand">
+        <a href="#top" class="logo" aria-label="JJB Drywall home">
+          <img src="images/logo.png" alt="JJB Drywall LLC" class="footer-logo">
+        </a>
+        <p class="footer-tagline">Family-owned, licensed and insured drywall contractor in York, PA.</p>
+        <ul class="footer-contact">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            <a href="tel:+17173180579"><span>Office/Estimator</span>(717) 318-0579</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            <a href="tel:+17176682126"><span>Project Manager</span>(717) 668-2126</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <a href="mailto:jjbdrywallllc@hotmail.com">jjbdrywallllc@hotmail.com</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            <span class="footer-plain">Based in York, PA</span>
+          </li>
+        </ul>
+        <!-- Social links: add Facebook / Instagram here once you have the page links. -->
       </div>
-      <p class="copyright">&copy; 2026 JJB Drywall LLC. All rights reserved.</p>
+
+      <!-- Column 2: page links -->
+      <nav class="footer-col" aria-label="Footer">
+        <h3>Sitemap</h3>
+        <ul class="footer-list">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#work">Our Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Column 3: services -->
+      <div class="footer-col">
+        <h3>Our Services</h3>
+        <ul class="footer-list">
+          <li><a href="#services">Repairs &amp; Patches</a></li>
+          <li><a href="#services">Hanging &amp; Installation</a></li>
+          <li><a href="#services">Taping &amp; Finishing</a></li>
+          <li><a href="#services">Textures &amp; Ceilings</a></li>
+          <li><a href="#services">Basements &amp; Remodels</a></li>
+          <li><a href="#services">Commercial Projects</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: towns -->
+      <div class="footer-col">
+        <h3>Areas We Serve</h3>
+        <ul class="footer-list">
+          <li><a href="#areas">York</a></li>
+          <li><a href="#areas">Lancaster</a></li>
+          <li><a href="#areas">Harrisburg</a></li>
+          <li><a href="#areas">Gettysburg</a></li>
+          <li><a href="#areas">Red Lion</a></li>
+          <li><a href="#areas">Shrewsbury</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-small footer-btn">Free Estimate</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 JJB Drywall LLC. All rights reserved.</p>
+        <p>Licensed &amp; insured &middot; Family-owned</p>
+      </div>
     </div>
   </footer>
 
@@ -543,6 +741,147 @@
           button.textContent = label;
         });
       });
+    })();
+  </script>
+
+  <!-- Reviews: shorten long reviews with a "Read more" link -->
+  <script>
+    (function () {
+      var cards = document.querySelectorAll('.review-card');
+      function setup() {
+        cards.forEach(function (card) {
+          var text = card.querySelector('.review-text');
+          var btn = card.querySelector('.read-more');
+          if (!text || !btn || card.dataset.open === '1') return;
+          text.classList.add('is-clamped');
+          btn.hidden = text.scrollHeight <= text.clientHeight + 2;
+        });
+      }
+      cards.forEach(function (card) {
+        var btn = card.querySelector('.read-more');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          var text = card.querySelector('.review-text');
+          var open = card.dataset.open === '1';
+          card.dataset.open = open ? '' : '1';
+          text.classList.toggle('is-clamped', open);
+          btn.textContent = open ? 'Read more' : 'Show less';
+        });
+      });
+      setup();
+      window.addEventListener('resize', setup);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(setup);
+    })();
+  </script>
+
+  <!-- Animations: sections fade in as you scroll, the numbers in About count up,
+       heading lines draw in, review stars light up and FAQ answers slide open -->
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      if (!root.classList.contains('js-anim')) return;
+      try {
+        var targets = [
+          '.section-head', '.work-card', '.ba-step', '.video-text', '.video-frame',
+          '.photo-band-inner', '.service-card', '.about-text', '.stat', '.rating-bar',
+          '.review-card', '.town-grid li', '.areas-note', '.faq-item', '.faq-cta',
+          '.contact-info', '.quote-form'
+        ].join(',');
+        var items = document.querySelectorAll(targets);
+
+        // Cards in the same row appear one after another
+        items.forEach(function (el) {
+          var i = 0, sib = el.previousElementSibling;
+          while (sib) { if (sib.matches(targets)) i++; sib = sib.previousElementSibling; }
+          el.style.setProperty('--reveal-delay', Math.min(i, 5) * 0.08 + 's');
+          el.classList.add('reveal');
+        });
+
+        // Count "10+" and "400+" up from zero
+        function countUp(el) {
+          var m = el.textContent.trim().match(/^(\d+)(\+?)$/);
+          if (!m) return;
+          var end = parseInt(m[1], 10), suffix = m[2], start = null, dur = 1400;
+          function step(t) {
+            if (start === null) start = t;
+            var p = Math.min((t - start) / dur, 1);
+            el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suffix;
+            if (p < 1) requestAnimationFrame(step);
+          }
+          el.textContent = '0' + suffix;
+          requestAnimationFrame(step);
+        }
+
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            var el = entry.target;
+            io.unobserve(el);
+            el.classList.add('is-visible');
+            var num = el.querySelector('.stat-number');
+            if (num) countUp(num);
+            // Heading accent lines draw outward, and review stars light up one by one
+            if (el.matches('.section-head')) el.classList.add('drawn');
+            el.querySelectorAll('.stars').forEach(function (s) { s.classList.add('lit'); });
+            // Once it has appeared, hand hover effects back to the normal styles
+            setTimeout(function () {
+              el.classList.remove('reveal', 'is-visible');
+              el.style.removeProperty('--reveal-delay');
+            }, 1300);
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+
+        // Split each row of stars so they can light up one at a time
+        document.querySelectorAll('#reviews .stars').forEach(function (s) {
+          var count = s.textContent.trim().length;
+          s.textContent = '';
+          for (var k = 0; k < count; k++) {
+            var star = document.createElement('span');
+            star.className = 'star';
+            star.textContent = '★';
+            star.style.setProperty('--i', k);
+            s.appendChild(star);
+          }
+        });
+
+        items.forEach(function (el) { io.observe(el); });
+
+        // FAQ answers slide open and closed smoothly
+        document.querySelectorAll('.faq-item').forEach(function (item) {
+          var summary = item.querySelector('summary');
+          var answer = item.querySelector('p');
+          if (!summary || !answer || !answer.animate) return;
+          summary.addEventListener('click', function (e) {
+            e.preventDefault();
+            if (item.dataset.busy) return;
+            item.dataset.busy = '1';
+            var pad = '22px';
+            answer.style.overflow = 'hidden';
+            var anim;
+            if (!item.open) {
+              item.open = true;
+              pad = getComputedStyle(answer).paddingBottom;
+              anim = answer.animate(
+                [{ height: '0px', paddingBottom: '0px', opacity: 0 },
+                 { height: answer.offsetHeight + 'px', paddingBottom: pad, opacity: 1 }],
+                { duration: 320, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)' });
+            } else {
+              anim = answer.animate(
+                [{ height: answer.offsetHeight + 'px', opacity: 1 },
+                 { height: '0px', paddingBottom: '0px', opacity: 0 }],
+                { duration: 240, easing: 'ease-in' });
+              anim.onfinish = function () { item.open = false; };
+            }
+            anim.addEventListener('finish', function () {
+              answer.style.overflow = '';
+              delete item.dataset.busy;
+            });
+          });
+        });
+      } catch (e) {
+        root.classList.remove('js-anim');
+      }
     })();
   </script>
 </body>
