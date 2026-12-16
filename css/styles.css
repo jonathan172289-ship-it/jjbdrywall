@@ -14,7 +14,7 @@
   --text: #3b2c23;
   --muted: #6e5d51;
 
-  --orange: #c8641a;
+  --orange: #b45814; /* deep enough for white button text to pass 4.5:1 contrast */
   --orange-hover: #a9521a;
   --orange-bright: #f08a36;
   --orange-soft: #fcebdb;
@@ -1053,15 +1053,6 @@ a.contact-item:hover { border-color: var(--orange); }
 .work-card:hover img,
 .ba-step:hover img { transform: scale(1.05); }
 
-.service-card,
-.town-grid li,
-.review-card { transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s; }
-.service-card:hover,
-.town-grid li:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--orange-soft); }
-.review-card:hover { transform: translateY(-4px); }
-.service-card .icon { transition: transform 0.3s ease; }
-.service-card:hover .icon { transform: rotate(-6deg) scale(1.08); }
-
 @media (prefers-reduced-motion: no-preference) {
   /* Top of the page: heading, line and button rise in one after another */
   .hero-text > * { animation: rise-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
@@ -1108,7 +1099,7 @@ a.contact-item:hover { border-color: var(--orange); }
     z-index: -1;
     background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.38), transparent);
     transform: skewX(-20deg);
-    animation: btn-shine 6s ease-in-out 2s infinite;
+    animation: btn-shine 6s ease-in-out 2s;
     pointer-events: none;
   }
 }
